@@ -1,4 +1,5 @@
 # 🧠 PaperMind - MCP 기반 AI 학술 논문 연구 어시스턴트
+> **EN** — AI academic-paper research assistant built around the Model Context Protocol (MCP). Claude optimizes search keywords, queries arXiv, checks result quality, and generates abstracts from the retrieved papers. Stack: React, Node.js, Claude API.
 
 > **MCP(Model Context Protocol)를 활용한 지능형 논문 검색 및 초록 생성 시스템**
 
